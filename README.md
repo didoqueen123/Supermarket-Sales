@@ -180,7 +180,3 @@ MIT License — 详见 [LICENSE](LICENSE)
 ## 📮 作者
 
 **GitHub**: [@didoqueen123](https://github.com/didoqueen123)
-
----
-
-*“真实商业数据不可能在 17 个维度上全部均匀。识别数据的局限，比跑通模型更重要。”*
